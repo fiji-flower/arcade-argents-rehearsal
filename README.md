@@ -6,6 +6,11 @@ between Fiji and the Arcade Keeper.
 This is a planning lab, not a game build. Nothing here changes the game. All
 wording is a proposal until it is approved and folded into the design bible.
 
+## The pair
+
+- 3D rehearsal (this page): https://fiji-flower.github.io/arcade-argents-rehearsal/
+- Dialogue atlas: https://fiji-flower.github.io/arcade-argent/
+
 ## Open it
 
 Live: **https://fiji-flower.github.io/arcade-argents-rehearsal/**
